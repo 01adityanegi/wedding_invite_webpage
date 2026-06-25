@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maneesha & Mohit - Wedding Invitation</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;600&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating Music Button -->
+  <button id="musicToggle" class="music-toggle" aria-label="Toggle Music">
+    <div class="music-bars">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+  </button>
+  <audio id="bgMusic" src="wedding-song.mp3" loop></audio>
+
+  <!-- 1. SPLASH SCREEN -->
+  <div id="splashScreen" class="splash-screen">
+    <div id="devPopup" class="dev-popup" role="dialog" aria-label="Developer info">
+      <div class="dev-popup-inner">
+        <span class="dev-popup-label">Developed by</span>
+        <a class="dev-popup-link" href="https://adityanegi.in" target="_blank"
+          rel="noopener noreferrer">adityanegi.in</a>
+        <button id="devPopupClose" class="dev-popup-close" aria-label="Close">×</button>
+      </div>
+    </div>
+    <div class="splash-content">
+      <div class="mandala-container">
+        <!-- Animated mandala SVG -->
+        <svg class="mandala-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2 4" />
+          <circle cx="50" cy="50" r="35" fill="none" stroke="var(--gold)" stroke-width="0.5" />
+          <path d="M50 15 Q60 30 50 50 Q40 30 50 15 Z" fill="none" class="mandala-petal" />
+          <path d="M50 85 Q60 70 50 50 Q40 70 50 85 Z" fill="none" class="mandala-petal" />
+          <path d="M15 50 Q30 40 50 50 Q30 60 15 50 Z" fill="none" class="mandala-petal" />
+          <path d="M85 50 Q70 40 50 50 Q70 60 85 50 Z" fill="none" class="mandala-petal" />
+
+          <path d="M25 25 Q40 35 50 50 Q35 40 25 25 Z" fill="none" class="mandala-petal" />
+          <path d="M75 75 Q60 65 50 50 Q65 60 75 75 Z" fill="none" class="mandala-petal" />
+          <path d="M25 75 Q40 65 50 50 Q35 60 25 75 Z" fill="none" class="mandala-petal" />
+          <path d="M75 25 Q60 35 50 50 Q65 40 75 25 Z" fill="none" class="mandala-petal" />
+        </svg>
+      </div>
+      <img src="assets/ganeshji.png" alt="Shri Ganesh" class="ganesha-img">
+      <div class="shloka-container">
+        <p class="shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ</p>
+        <p class="shloka">निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+        <p class="shloka-translit">Vakratunda Mahakaya Suryakoti Samaprabha<br>Nirvighnam Kuru Me Deva Sarvakaryeshu
+          Sarvada</p>
+      </div>
+      <button id="enterBtn" class="btn-primary">Enter & Seek Blessings</button>
+      <div
+        style="margin-top: 15px; font-family: var(--font-heading); color: var(--champagne); font-size: 0.95rem; opacity: 0.9;">
+        Developed by <a href="https://adityanegi.in" target="_blank" rel="noopener noreferrer"
+          style="color: var(--gold); text-decoration: underline;">adityanegi.in</a>
+      </div>
+    </div>
+
+  </div>
+
+  <main id="mainContent" class="hidden">
+
+    <!-- 2. HERO SECTION -->
+    <section id="hero" class="section-hero">
+      <div id="petalsContainer" class="petals-container"></div>
+      <div class="hero-content">
+        <h3 class="hero-subtitle caps-small">Vivah Samaroh</h3>
+        <div class="couple-names-wrapper">
+          <h1 class="hero-title gradient-text" style="line-height: 1; margin-bottom: 0.5rem;">Maneesha</h1>
+          <p class="parent-line" style="margin-top: 0; margin-bottom: 1.5rem;">
+            <span class="parent-relation">D/o</span> Mrs. Mohani Negi & Mr. Sher Singh Negi
+          </p>
+
+          <h2 class="hero-title gradient-text" style="font-size: clamp(2.5rem, 6vw, 4.5rem); margin: 0;">&amp;</h2>
+
+          <h1 class="hero-title gradient-text" style="line-height: 1; margin-bottom: 0.5rem;">Mohit</h1>
+          <p class="parent-line" style="margin-top: 0; margin-bottom: 2rem;">
+            <span class="parent-relation">S/o</span> Mrs. Meena Bargali & Mr. Kisan Singh Bargali
+          </p>
+        </div>
+
+        <svg class="marigold-divider" viewBox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="10" fill="var(--gold)" />
+          <circle cx="60" cy="20" r="10" fill="var(--gold)" />
+          <circle cx="100" cy="20" r="10" fill="var(--gold)" />
+          <circle cx="140" cy="20" r="10" fill="var(--gold)" />
+          <circle cx="180" cy="20" r="10" fill="var(--gold)" />
+          <path d="M30 20 H50 M70 20 H90 M110 20 H130 M150 20 H170" stroke="var(--gold)" stroke-width="2" />
+        </svg>
+
+        <p class="hero-date">11 & 12 May 2026 | Haldwani</p>
+
+        <div class="countdown-container">
+          <div class="countdown-box"><span id="cd-days">00</span><small>Days</small></div>
+          <div class="countdown-box"><span id="cd-hours">00</span><small>Hours</small></div>
+          <div class="countdown-box"><span id="cd-mins">00</span><small>Mins</small></div>
+          <div class="countdown-box"><span id="cd-secs">00</span><small>Secs</small></div>
+        </div>
+
+        <div class="hero-address-card">
+          <div class="address-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div class="address-text">
+            <h4 class="address-title">Wedding Venue</h4>
+            <p>Our Residence<br>Himmatpur Baijnath, Belwal Colony - 2<br>Gas Godam Road, Haldwani</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GANESH POOJA SECTION -->
+    <section id="ganesh-pooja" class="section-pooja fade-up">
+      <div class="container split-layout">
+        <div class="visual left-visual">
+          <video class="section-video" autoplay muted loop playsinline>
+            <source src="assets/ganashpooja.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="content right-content">
+          <div class="card">
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+
+          <h2 class="section-title">Ganesh Pooja</h2>
+          <div class="event-details">
+            <p><strong>11 May 2026 | 9:00 AM</strong></p>
+            <p class="address-small">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+            <span class="badge">Dress Code: Saffron / Yellow / White</span>
+            <p class="desc">We begin with the blessings of Shri Ganesh Ji. Join us as we invoke divine grace to sanctify
+              this union.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HALDI CEREMONY SECTION -->
+    <section id="haldi" class="section-haldi fade-up">
+      <div class="container flex-col-center">
+        <div class="section-image-container">
+          <img src="assets/haldi.jpg" alt="Haldi Ceremony" class="section-image">
+        </div>
+        <div class="card haldi-card">
+          <h2 class="section-title title-maroon">Haldi Ceremony</h2>
+          <div class="event-details">
+            <p><strong>11 May 2026 | 10:00 AM</strong></p>
+            <p class="address-small">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+            <span class="badge badge-yellow">Dress Code: Wear Yellow — Come ready to get colorful!</span>
+            <p class="desc">Let the turmeric glow bless Mansi & Mohit with radiance and joy as family daubs them with
+              haldi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MEHENDI CEREMONY SECTION -->
+    <section id="mehendi" class="section-mehendi fade-up">
+      <div class="mandala-overlay"></div>
+      <div class="container split-layout reverse-layout">
+        <div class="content left-content">
+          <div class="card mehendi-card">
+            <h2 class="section-title title-gold">Mehendi Ceremony</h2>
+          <div class="event-details">
+            <p><strong>11 May 2026 | 7:00 PM</strong></p>
+            <p class="address-small">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+            <span class="badge badge-green">Dress Code: Green / Pink / Festive</span>
+            <p class="desc">The night blooms with henna patterns as mehendi artists create art on the bride's hands.</p>
+          </div>
+        </div>
+        </div>
+        <div class="visual right-visual">
+          <video class="section-video" autoplay muted loop playsinline>
+            <source src="assets/mehandi.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SANGEET CEREMONY SECTION -->
+    <section id="sangeet" class="section-sangeet fade-up">
+      <div class="curtain curtain-left"></div>
+      <div class="curtain curtain-right"></div>
+      <div class="container flex-col-center">
+        <div class="section-video-container">
+          <video class="section-video" autoplay muted loop playsinline>
+            <source src="assets/sangeet.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="card sangeet-card">
+          <h2 class="section-title">Sangeet Samaroh</h2>
+          <div class="event-details text-light">
+            <p><strong>11 May 2026 | 7:00 PM</strong></p>
+            <p class="address-small">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+            <span class="badge badge-glam">Dress Code: Bollywood Glam — dress to dazzle</span>
+            <p class="desc">An evening of music, dance and celebration as family and friends perform for the couple.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. VIVAH SECTION -->
+    <section id="vivah" class="section-vivah fade-up">
+      <div class="container flex-col-center">
+        <div class="section-video-container">
+          <video class="section-video" autoplay muted loop playsinline>
+            <source src="assets/wedding.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="card vivah-card">
+          <h2 class="section-title gradient-text large-title">Vivah Samaroh</h2>
+          <div class="event-details text-light">
+            <p><strong>12 May 2026 | 10:00 AM (Shubh Muhurat)</strong></p>
+            <p class="address-small">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+            <div class="timings">
+              <p>Baraat Arrival: 9:00 AM</p>
+              <p>Phere: 10:30 AM</p>
+            </div>
+            <span class="badge badge-ethnic">Dress Code: Traditional / Ethnic — Saree, Sherwani, Lehenga</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. VIDAI SECTION -->
+    <section id="vidai" class="section-vidai fade-up">
+      <div id="vidaiPetals" class="petals-container slow-petals"></div>
+      <div class="container flex-col-center">
+        <!-- Driving Car SVG -->
+        <div class="car-scene">
+          <svg class="car-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30 60 L40 30 L90 30 L110 60 Z" fill="var(--deep-maroon)" />
+            <rect x="20" y="60" width="100" height="20" rx="5" fill="var(--deep-maroon)" />
+            <circle cx="45" cy="80" r="12" fill="#333" />
+            <circle cx="45" cy="80" r="6" fill="#ccc" />
+            <circle cx="95" cy="80" r="12" fill="#333" />
+            <circle cx="95" cy="80" r="6" fill="#ccc" />
+            <!-- Flower garlands -->
+            <circle cx="40" cy="30" r="3" fill="var(--gold)" />
+            <circle cx="50" cy="30" r="3" fill="var(--gold)" />
+            <circle cx="60" cy="30" r="3" fill="var(--gold)" />
+            <circle cx="70" cy="30" r="3" fill="var(--gold)" />
+            <circle cx="80" cy="30" r="3" fill="var(--gold)" />
+            <circle cx="90" cy="30" r="3" fill="var(--gold)" />
+          </svg>
+          <div class="flower-trail">
+            <span class="trail-petal"></span><span class="trail-petal"></span><span class="trail-petal"></span>
+          </div>
+        </div>
+
+        <div class="section-video-container">
+          <video class="section-video" autoplay muted loop playsinline>
+            <source src="assets/vidai_final.mp4" type="video/mp4">
+            <source src="assets/vidai.mov" type="video/quicktime">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="card vidai-card">
+          <h2 class="section-title title-maroon">Vidai</h2>
+          <div class="event-details">
+            <p><strong>12 May 2026 | 5:00 PM</strong></p>
+            <p class="emotional-text">"As Mansi steps into her new home, she carries with her our love, our prayers, and
+              our blessings."</p>
+          </div>
+          <svg class="doli-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="30" width="60" height="50" fill="none" stroke="var(--gold)" stroke-width="2" />
+            <path d="M10 50 L90 50" stroke="var(--gold)" stroke-width="4" />
+            <path d="M20 30 Q50 10 80 30" fill="var(--deep-maroon)" />
+            <path class="doli-curtain" d="M25 30 L40 80 L30 80 Z" fill="var(--blush)" />
+            <path class="doli-curtain" d="M75 30 L60 80 L70 80 Z" fill="var(--blush)" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PERSONALIZED INVITATION SECTION -->
+    <section id="invitation" class="section-invite fade-up">
+      <div class="container invite-container">
+        <h2 class="section-title title-gold">Your Personal Invitation</h2>
+        <p class="subtext">Enter your name and receive your own wedding invitation card</p>
+        <div class="form-group">
+          <input type="text" id="guestName" placeholder="Your Full Name">
+          <button id="generateBtn" class="btn-primary">Generate My Invitation</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LOCATION MAP SECTION -->
+    <section id="location" class="section-map fade-up" style="background: var(--ivory); padding: 4rem 2rem;">
+      <div class="container flex-col-center">
+        <div class="card map-card" style="max-width: 800px; width: 100%; border: 1px solid var(--gold); padding: 2rem;">
+          <h2 class="section-title title-maroon">Venue Location</h2>
+          <p class="address-small" style="text-align: center; font-size: 1.1rem; color: #555; margin-bottom: 1.5rem;">
+            Gas Godam Road, Himmatpur Baijnath, Haldwani
+          </p>
+          <div class="map-container" style="border: 2px solid var(--gold); border-radius: 8px; overflow: hidden; height: 350px;">
+            <iframe 
+              width="100%" 
+              height="100%" 
+              frameborder="0" 
+              scrolling="no" 
+              marginheight="0" 
+              marginwidth="0" 
+              src="https://maps.google.com/maps?width=100%25&amp;height=100%25&amp;hl=en&amp;q=Gas%20Godam%20Road,%20Himmatpur%20Baijnath,%20Haldwani,%20Uttarakhand+(Wedding%20Venue)&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=B&amp;output=embed">
+            </iframe>
+          </div>
+          <div style="margin-top: 1.5rem; text-align: center;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Gas+Godam+Road,+Himmatpur+Baijnath,+Haldwani" target="_blank" class="btn-primary" style="display: inline-block; background: var(--gold); color: var(--deep-maroon);">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="site-footer">
+      <div class="monogram-circle">
+        <span>M&M</span>
+      </div>
+      <p class="footer-blessings">With love & blessings from both families</p>
+      <p class="footer-date">11 & 12 May 2026 | Haldwani</p>
+      <p class="footer-dev">
+        Developed by <a class="dev-link" href="https://adityanegi.in" target="_blank"
+          rel="noopener noreferrer">adityanegi.in</a>
+      </p>
+    </footer>
+
+  </main>
+
+  <!-- INVITATION MODAL -->
+  <div id="inviteModal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <div id="inviteCard" class="card-export">
+        <div class="crn crn-tl"></div>
+        <div class="crn crn-tr"></div>
+        <div class="crn crn-bl"></div>
+        <div class="crn crn-br"></div>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Lord_Ganesha.svg/400px-Lord_Ganesha.svg.png"
+          class="card-ganesha" alt="Ganesha">
+        <p class="card-sanskrit">॥ शुभ विवाह ॥</p>
+        <h3 class="card-greeting">Dear <span id="cardGuestName">Guest</span>,</h3>
+        <p class="card-text">You are warmly invited to celebrate the wedding of</p>
+        <h2 class="card-couple gradient-text">Maneesha (Mansi) & Mohit</h2>
+
+        <table class="card-table">
+          <tr>
+            <th>Event</th>
+            <th>Date</th>
+            <th>Time</th>
+          </tr>
+          <tr>
+            <td>Ganesh Pooja</td>
+            <td>11 May 2026</td>
+            <td>9:00 AM</td>
+          </tr>
+          <tr>
+            <td>Haldi</td>
+            <td>11 May 2026</td>
+            <td>10:00 AM</td>
+          </tr>
+          <tr>
+            <td>Mehendi/Sangeet</td>
+            <td>11 May 2026</td>
+            <td>7:00 PM</td>
+          </tr>
+          <tr>
+            <td>Vivah</td>
+            <td>12 May 2026</td>
+            <td>10:00 AM</td>
+          </tr>
+          <tr>
+            <td>Vidai</td>
+            <td>12 May 2026</td>
+            <td>5:00 PM</td>
+          </tr>
+        </table>
+
+        <p class="card-venue">At Our Residence, Himmatpur Baijnath, Haldwani</p>
+        <div class="card-monogram">M &hearts; M</div>
+        <p
+          style="font-size: 12px; margin-top: 15px; color: var(--gold); font-family: var(--font-heading); opacity: 0.8;">
+          Developed by adityanegi.in</p>
+      </div>
+
+      <div class="modal-actions">
+        <button id="downloadBtn" class="btn-action">Download as PNG</button>
+        <a id="whatsappBtn" href="#" target="_blank" class="btn-action btn-wa">Share on WhatsApp</a>
+        <button id="closeModalBtn" class="btn-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
